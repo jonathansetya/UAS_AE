@@ -19,7 +19,7 @@ data = np.array([
 ])
 
 # =============================
-# 2. PARAMETER (SESUAI PERMINTAAN)
+# 2. PARAMETER FIREFLY
 # =============================
 alpha = 0.2       # Randomisasi
 beta0 = 0.5       # Daya Tarik Awal
@@ -81,7 +81,7 @@ else:
 print("----------------------------------------")
 
 # =============================
-# 6. PROSES PERGERAKAN (DENGAN GAMMA)
+# 6. PROSES PERGERAKAN FIREFLY
 # =============================
 print("      UPDATE POSISI FIREFLY KALAH       ")
 print("========================================")
